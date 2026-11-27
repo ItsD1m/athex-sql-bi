@@ -1,0 +1,27 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- Generated artifacts ----
+# athex.db and exports/ are rebuilt from source in ~2 minutes:
+#   python 01_build_database.py && python 03_export_for_powerbi.py
+# Price data is pulled from Yahoo Finance and is not redistributed here.
+athex.db
+*.db-journal
+exports/
+
+# ---- IDE / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Secrets ----
+.env
+.env.*
+*.pem
+*.key
+credentials.*
